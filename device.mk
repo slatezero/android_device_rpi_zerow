@@ -3,13 +3,13 @@ PRODUCT_PACKAGES += \
 	gralloc.rpi
 
 #Init.rc
-PRODUCT_COPY_FILES += device/rpi/pizero/init.rc:root/init.rc
+PRODUCT_COPY_FILES += device/rpi/zerow/init.rc:root/init.rc
 
 PRODUCT_COPY_FILES += \
-	device/rpi/pizero/ueventd.rpi.rc:root/ueventd.rpi.rc
+	device/rpi/zerow/ueventd.rpi.rc:root/ueventd.rpi.rc
 
 PRODUCT_COPY_FILES += \
-	device/rpi/pizero/vold.fstab:system/etc/vold.fstab
+	device/rpi/zerow/vold.fstab:system/etc/vold.fstab
 
 PRODUCT_COPY_FILES += \
 	device/rpi/zerow/bt/BCM43430A1.hcd:system/etc/firmware/brcm/BCM43430A1.hcd \
