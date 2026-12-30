@@ -1,0 +1,5 @@
+git clone --branch pie-release --depth 1 https://android.googlesource.com/platform/prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9 ~/cm9/prebuilt/linux-x86/toolchain/arm-linux-androideabi-4.9
+cd ~/cm9/prebuilt/linux-x86/toolchain/arm-linux-androideabi-4.9/bin
+for f in arm-linux-androideabi-*; do ln -sf "$f" "${f/arm-linux-androideabi-/arm-eabi-}"; done
+cd ~/cm9
+~/cm9/prebuilt/linux-x86/toolchain/arm-linux-androideabi-4.9/bin/arm-eabi-gcc --version

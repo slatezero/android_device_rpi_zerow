@@ -13,6 +13,11 @@ TARGET_ARCH_VARIANT_CPU := arm1176jzf-s
 
 TARGET_KERNEL_SOURCE := kernel/rpi/bcm2835
 
+# Depends on:
+# https://android.googlesource.com/platform/prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9/
+# Read toolchains.mkdn for help
+ARM_EABI_TOOLCHAIN := $(ANDROID_BUILD_TOP)/prebuilt/linux-x86/toolchain/arm-linux-androideabi-4.9/bin
+
 TARGET_NO_KERNEL := false
 TARGET_KERNEL_CONFIG := rpi_android_defconfig
 BOARD_KERNEL_DTBS := true
