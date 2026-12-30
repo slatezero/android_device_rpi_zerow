@@ -11,6 +11,8 @@ ARCH_ARM_HAVE_VFP := true
 ARCH_ARM_HAVE_TLS_REGISTER := true
 TARGET_ARCH_VARIANT_CPU := arm1176jzf-s
 
+TARGET_KERNEL_SOURCE := kernel/rpi/bcm2835
+
 TARGET_NO_KERNEL := false
 TARGET_KERNEL_CONFIG := rpi_android_defconfig
 BOARD_KERNEL_DTBS := true
