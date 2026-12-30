@@ -13,6 +13,9 @@ TARGET_ARCH_VARIANT_CPU := arm1176jzf-s
 
 TARGET_NO_KERNEL := false
 TARGET_KERNEL_CONFIG := rpi_android_defconfig
+BOARD_KERNEL_DTBS := true
+BOARD_KERNEL_DTB := bcm2708-rpi-0-w.dtb
+BOARD_KERNEL_CMDLINE := console=ttyS0,115200 console=tty1 androidboot.hardware=rpi rootwait
 
 TARGET_USERIMAGES_USE_EXT4 := true
 TARGET_USERIMAGES_SPARSE_EXT_DISABLED := true
@@ -28,13 +31,15 @@ BUILD_WITH_ALSA_UTILS := true
 BOARD_HAVE_BLUETOOTH := false
 USE_CAMERA_STUB := true
 
-#EGL
-BOARD_EGL_CFG := device/rpi/raspberrypi/egl.cfg
-USE_OPENGL_RENDERER := true
+BOARD_WPA_SUPPLICANT_DRIVER := NL80211
+WPA_SUPPLICANT_VERSION := VER_0_8_X
+BOARD_HOSTAPD_DRIVER := NL80211
 
+#EGL
+BOARD_EGL_CFG := device/rpi/zerow/egl.cfg
+USE_OPENGL_RENDERER := false
 
 JS_ENGINE := v8
 HTTP := chrome
 WITH_JIT := true
 ENABLE_JSC_JIT := true
-

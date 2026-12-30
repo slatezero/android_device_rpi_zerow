@@ -1,0 +1,8 @@
+kernel=kernel
+initramfs ramdisk.img followkernel
+avoid_warnings=2
+disable_splash=1
+gpu_mem=64
+dtparam=audio=on
+dtoverlay=vc4-fkms-v3d,cma-96
+dtoverlay=ili9341

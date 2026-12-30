@@ -1,1 +1,2 @@
-add_lunch_combo cm_raspberrypi-eng
+add_lunch_combo cm_zerow-eng
+add_lunch_combo cm_zerow-userdebug
