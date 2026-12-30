@@ -12,7 +12,7 @@ PRODUCT_COPY_FILES += \
 	device/rpi/pizero/vold.fstab:system/etc/vold.fstab
 
 PRODUCT_COPY_FILES += \
-	kernel/rpi/bcm2835/firmware/brcm/BCM43430A1.hcd:system/etc/firmware/brcm/BCM43430A1.hcd \
+	device/rpi/zerow/bt/BCM43430A1.hcd:system/etc/firmware/brcm/BCM43430A1.hcd \
 	device/rpi/zerow/wpa_supplicant.conf:system/etc/wifi/wpa_supplicant.conf \
 	device/rpi/zerow/ts/ads7846_ts.idc:system/usr/idc/ads7846_ts.idc
 
