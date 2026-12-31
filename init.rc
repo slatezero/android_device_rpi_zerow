@@ -475,6 +475,12 @@ service media /system/bin/mediaserver
     group audio camera inet net_bt net_bt_admin net_bw_acct drmrpc
     ioprio rt 4
 
+# DEBUG: print display related logcat to the screen (no adb/keyboard needed). Remove once HDMI works.
+service lcdbg /system/bin/logcat -v time -s gralloc.rpi:V SurfaceFlinger:V libEGL:V BootAnimation:V
+    class main
+    user root
+    console
+
 service bootanim /system/bin/bootanimation
     class main
     user graphics
