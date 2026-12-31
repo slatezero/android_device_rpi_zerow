@@ -2,3 +2,6 @@
 /dev/dri/controlD64   0660   system     graphics
 /dev/dri/renderD128   0666   system     graphics
 /dev/vchiq            0666   system     graphics
+/dev/card0            0660   system     graphics
+/dev/controlD64       0660   system     graphics
+/dev/renderD128       0666   system     graphics
