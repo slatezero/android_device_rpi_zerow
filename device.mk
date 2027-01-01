@@ -26,4 +26,6 @@ PRODUCT_PROPERTY_OVERRIDES += \
 	dalvik.vm.heapsize=64m \
 	ro.opengles.version=65537 \
 	debug.sf.hw=0 \
-	debug.fb.rgb565=1
+	debug.fb.rgb565=1 \
+	ro.zerow.mode=1280x720 \
+	debug.sf.nobootanimation=1
